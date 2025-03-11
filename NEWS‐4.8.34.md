@@ -1,0 +1,50 @@
+# Midnight Commander 4.8.34
+
+## What's Changed
+
+[**View all closed tickets for this release**](https://github.com/MidnightCommander/mc/milestone/46?closed=1)
+
+### Core
+
+  * Remove support for PCRE and PCRE2 search engines (#4655)
+  * Migrate formatter from `indent` to `clang-format` (#4592)
+  * Rework building with NCurses (#3628):
+      - remove `--with-screen=ncursesw`
+      - `ncursesw` is preferred over `ncurses`
+      - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
+
+### VFS
+
+  * Support for SquashFS in extfs (#3147)
+
+### Editor
+
+  * Update RPM SPEC file syntax highlighting (#4638)
+  * Add new syntax highlighting rules:
+    - APKBUILD (Alpine package build script) (#4637)
+    - Mutt config files (#4645)
+    - Turtle RDF (#4644)
+  * Highlight `meson_options.txt` as `meson.build` (#4660)
+
+### Viewer
+
+### Diff viewer
+
+### Misc
+
+### Fixes
+
+  * Fix kitty keyboard protocol parsing of Ctrl-O (#4663)
+  * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
+  * Clicking on the panel sort order indicator resets ordering by first column (#4647)
+  * Fails to read directory if resized while external editor was running (#4636)
+  * Segfault when dragging mouse in half-empty panel (#4651)
+  * mcedit: segfault after pressing Shift+F4 (#4650)
+  * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
+  * mcedit: anchored regex line matching inconsistencies (#4072)
+  * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
+
+**Full Changelog**: https://github.com/MidnightCommander/mc/compare/4.8.33...4.8.34
+
+
+
