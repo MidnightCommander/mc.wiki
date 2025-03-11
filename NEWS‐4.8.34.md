@@ -10,7 +10,7 @@
   * Migrate formatter from `indent` to `clang-format` (#4592)
   * Rework building with NCurses (#3628):
       - remove `--with-screen=ncursesw`
-      - `ncursesw` is preferred over `ncurses`
+      -  `ncursesw` is preferred over `ncurses`
       - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
 
 ### VFS
@@ -43,8 +43,3 @@
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
   * mcedit: anchored regex line matching inconsistencies (#4072)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
-
-**Full Changelog**: https://github.com/MidnightCommander/mc/compare/4.8.33...4.8.34
-
-
-
