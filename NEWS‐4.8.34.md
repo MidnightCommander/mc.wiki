@@ -31,6 +31,7 @@
 ### Diff viewer
 
 ### Misc
+  * Implement online man pages rendering and extend linter (#4666)
 
 ### Fixes
 
