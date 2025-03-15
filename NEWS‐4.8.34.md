@@ -35,6 +35,7 @@
 
 ### Fixes
 
+  * Patterns in mc's configuration files are assumed to be in ASCII character set (#4665)
   * Fix kitty keyboard protocol parsing of Ctrl-O (#4663)
   * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
