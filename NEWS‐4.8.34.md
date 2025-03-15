@@ -21,9 +21,9 @@
 
   * Update RPM SPEC file syntax highlighting (#4638)
   * Add new syntax highlighting rules:
-    - APKBUILD (Alpine package build script) (#4637)
-    - Mutt config files (#4645)
-    - Turtle RDF (#4644)
+      - APKBUILD (Alpine package build script) (#4637)
+      - Mutt config files (#4645)
+      - Turtle RDF (#4644)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
 
 ### Viewer
