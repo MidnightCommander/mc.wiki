@@ -1,5 +1,7 @@
 # Midnight Commander 4.8.34
 
+During this release cycle, we migrated our development infrastructure from the Trac instance to GitHub. The issue tracker is now merged with our canonical repository and the new website is built using `mkdocs`.
+
 ## What's Changed
 
 [**View all closed tickets for this release**](https://github.com/MidnightCommander/mc/milestone/46?closed=1)
