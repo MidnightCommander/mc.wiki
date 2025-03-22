@@ -41,7 +41,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Fix kitty keyboard protocol parsing of Ctrl-O (#4663)
   * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
-  * Fails to read directory if resized while external editor was running (#4636)
+  * Fails to read directory if resized while external editor was running (#4636, #4673)
   * Segfault when dragging mouse in half-empty panel (#4651)
   * Condition on USE_STATVFS in filegui.c desynchronized with one in mc-get-fs-info.m4 (#4664)
   * mcedit: segfault after pressing Shift+F4 (#4650)
