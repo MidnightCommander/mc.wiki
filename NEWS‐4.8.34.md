@@ -9,6 +9,7 @@ During this release cycle, we migrated our development infrastructure from the T
 ### Core
 
   * Remove support for PCRE and PCRE2 search engines (#4655)
+  * Remove configure option --enable-charset/--disable-charset, Charsets are enabled permanently (#4674)
   * Migrate formatter from `indent` to `clang-format` (#4592)
   * Rework building with NCurses (#3628):
       - remove `--with-screen=ncursesw`
