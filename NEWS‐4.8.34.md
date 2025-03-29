@@ -19,6 +19,7 @@ During this release cycle, we migrated our development infrastructure from the T
 ### VFS
 
   * Support for SquashFS in extfs (#3147)
+      - `usqfs` parser ignored first 4 lines of the file listing (#4678)
 
 ### Editor
 
