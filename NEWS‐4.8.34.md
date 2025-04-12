@@ -29,6 +29,7 @@ During this release cycle, we migrated our development infrastructure from the T
       - Mutt config files (#4645)
       - Turtle RDF (#4644)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
+  * Add menu item to toggle right margin (#4683)
 
 ### Viewer
 
