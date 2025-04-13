@@ -38,6 +38,7 @@ During this release cycle, we migrated our development infrastructure from the T
 ### Misc
   * Implement online man pages rendering and extend linter (#4666)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
+  * Various fixes to shipped skins (#4684)
 
 ### Fixes
 
