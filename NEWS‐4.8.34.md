@@ -55,3 +55,4 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcedit: anchored regex line matching inconsistencies (#4072)
   * sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
+  * Use compiler attribute detection and add `nonstring` annotations (#4690)
