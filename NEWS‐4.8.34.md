@@ -13,9 +13,8 @@ During this release cycle, we migrated our development infrastructure from the T
   * Migrate formatter from `indent` to `clang-format` (#4592)
   * Rework building with NCurses (#3628):
       - remove `--with-screen=ncursesw`
-      -  `ncursesw` is preferred over `ncurses`
+      - `ncursesw` is preferred over `ncurses`
       - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
-  * Show directory size in 'bsize' format if computed (#4700)
 
 ### VFS
 
@@ -37,6 +36,9 @@ During this release cycle, we migrated our development infrastructure from the T
 ### Diff viewer
 
 ### Misc
+
+  * Add `SortByVersion` keymap entry (#4695)
+  * Show directory size in `bsize` format if computed (#4700)
   * Implement online man pages rendering and extend linter (#4666)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
   * Various fixes to shipped skins (#4684)
