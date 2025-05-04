@@ -37,6 +37,7 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Misc
 
+  * Fix `\e` handling in man2hlp converter (#4691)
   * Add `SortByVersion` keymap entry (#4695)
   * Show directory size in `bsize` format if computed (#4700)
   * Implement online man pages rendering and extend linter (#4666)
