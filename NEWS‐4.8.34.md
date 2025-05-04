@@ -15,6 +15,7 @@ During this release cycle, we migrated our development infrastructure from the T
       - remove `--with-screen=ncursesw`
       -  `ncursesw` is preferred over `ncurses`
       - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
+  * Show directory size in 'bsize' format if computed (#4700)
 
 ### VFS
 
