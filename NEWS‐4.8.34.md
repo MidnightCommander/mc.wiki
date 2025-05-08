@@ -10,11 +10,13 @@ During this release cycle, we migrated our development infrastructure from the T
 
   * Remove support for PCRE and PCRE2 search engines (#4655)
   * Remove configure option --enable-charset/--disable-charset, Charsets are enabled permanently (#4674)
-  * Migrate formatter from `indent` to `clang-format` (#4592)
   * Rework building with NCurses (#3628):
       - remove `--with-screen=ncursesw`
       - `ncursesw` is preferred over `ncurses`
       - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
+  * Enable filename scrolling by default and fix background color (#4685)
+  * Add `SortByVersion` keymap entry (#4695)
+  * Show directory size in `bsize` format if computed (#4700)
 
 ### VFS
 
@@ -37,10 +39,8 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Misc
 
-  * Enable filename scrolling by default and fix background color (#4685)
-  * Add `SortByVersion` keymap entry (#4695)
-  * Show directory size in `bsize` format if computed (#4700)
-  * Implement online man pages rendering and extend linter (#4666)
+  * Migrate formatter from `indent` to `clang-format` (#4592)
+  * Implement online man pages rendering and extend linter (#4666, #4691)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
   * Various fixes to shipped skins (#4684)
   * Create a skin repository (#2147)
@@ -60,4 +60,3 @@ During this release cycle, we migrated our development infrastructure from the T
   * sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
-  * Fix `\e` handling in man2hlp converter (#4691)
