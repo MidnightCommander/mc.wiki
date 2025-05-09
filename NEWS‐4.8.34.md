@@ -17,6 +17,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Enable filename scrolling by default and fix background color (#4685)
   * Add `SortByVersion` keymap entry (#4695)
   * Show directory size in `bsize` format if computed (#4700)
+  * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
 
 ### VFS
 
