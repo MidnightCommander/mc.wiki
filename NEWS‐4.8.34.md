@@ -57,6 +57,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
   * Fails to read directory if resized while external editor was running (#4636, #4673)
   * Segfault when dragging mouse in half-empty panel (#4651)
+  * File name in the error message is elided (#4661)
   * Condition on USE_STATVFS in filegui.c desynchronized with one in mc-get-fs-info.m4 (#4664)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
