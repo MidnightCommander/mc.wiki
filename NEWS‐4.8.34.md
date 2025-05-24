@@ -56,7 +56,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Patterns in mc's configuration files are assumed to be in ASCII character set (#4665)
   * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
-  * Fails to read directory if resized while external editor was running (#4636, #4673)
+  * Fails to read directory if resized while external editor was running (#4636, #4673, #4712)
   * Segfault when dragging mouse in half-empty panel (#4651)
   * File name in the error message is elided (#4661)
   * Condition on USE_STATVFS in filegui.c desynchronized with one in mc-get-fs-info.m4 (#4664)
