@@ -15,6 +15,7 @@ During this release cycle, we migrated our development infrastructure from the T
       - `ncursesw` is preferred over `ncurses`
       - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
   * Remove "Display bits" dialog (#1612)
+  * Add about box for `mc` and show display info there (#4704)
   * Add `SortByVersion` keymap entry (#4695)
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling by default and fix background color (#4685)
