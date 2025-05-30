@@ -44,6 +44,7 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Misc
 
+  * Remove obsolete cppcheck & doxygen infrastructure (#4573)
   * Migrate formatter from `indent` to `clang-format` (#4592)
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
   * Implement online man pages rendering and extend linter (#4666, #4691)
