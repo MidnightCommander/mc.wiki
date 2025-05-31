@@ -54,18 +54,18 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Fixes
 
-  * Fix kitty keyboard protocol parsing of Ctrl-O (#4663)
-  * Fix `patchfs` for `Z`, `xz` & `zst` compressed diffs (#4707)
   * Patterns in mc's configuration files are assumed to be in ASCII character set (#4665)
   * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
   * `ctrl-x ctr-t` doesn't copy selected file on other panel to command line (#4716)
-  * Fails to read directory if resized while external editor was running (#4636, #4673, #4712)
   * Segfault when dragging mouse in half-empty panel (#4651)
+  * Fails to read directory if resized while external editor was running (#4636, #4673, #4712)
   * File name in the error message is elided (#4661)
   * Condition on USE_STATVFS in filegui.c desynchronized with one in mc-get-fs-info.m4 (#4664)
+  * Incorrect kitty keyboard protocol parsing of Ctrl-O (#4663)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
   * mcedit: anchored regex line matching inconsistencies (#4072)
   * sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
+  * vfs: patchfs doesn't work  for `Z`, `xz` & `zst` compressed diffs (#4707)
