@@ -66,6 +66,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
   * mcedit: anchored regex line matching inconsistencies (#4072)
+  * mcedit: fix basic heredoc highlighting for shell syntax (#4715)
   * sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
   * vfs: patchfs doesn't work  for `Z`, `xz` & `zst` compressed diffs (#4707)
