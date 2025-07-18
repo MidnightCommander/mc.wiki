@@ -51,6 +51,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
   * Various fixes to shipped skins (#4684)
   * Create a skin repository (#2147)
+  * Fix and clarify description of user menu macros (#4734)
   * Update `.gitignore` patterns (#4728)
 
 ### Fixes
