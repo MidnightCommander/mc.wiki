@@ -51,10 +51,10 @@ During this release cycle, we migrated our development infrastructure from the T
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
   * Various fixes to shipped skins (#4684)
   * Create a skin repository (#2147)
+  * Update `.gitignore` patterns (#4728)
 
 ### Fixes
 
-  * Update `.gitignore` patterns (#4728)
   * Fix %pkglibexecdir% leaking into man pages in some cases (#4729)
   * Patterns in mc's configuration files are assumed to be in ASCII character set (#4665)
   * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
