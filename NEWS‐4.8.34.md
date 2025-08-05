@@ -20,6 +20,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling by default and fix background color (#4685)
   * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
+  * Add `mc-wrapper` for fish shell (#4726)
   * strutil: use signed type for string length (#4706)
 
 ### VFS
