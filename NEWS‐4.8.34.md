@@ -73,7 +73,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
   * mcedit: anchored regex line matching inconsistencies (#4072)
   * mcedit: fix basic heredoc highlighting for shell syntax (#4715)
-  * mcedit: segfault when opening Syntax file (#4717)
+  * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: file is marked as modified if a user_menu item executes but doesn't modify that file (#4733)
   * sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
