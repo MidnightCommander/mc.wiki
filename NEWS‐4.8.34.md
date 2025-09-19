@@ -71,6 +71,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Condition on USE_STATVFS in filegui.c desynchronized with one in mc-get-fs-info.m4 (#4664)
   * Incorrect kitty keyboard protocol parsing of Ctrl-O (#4663)
   * Right arrow on file in Lynx-like motion mode works like Tab if command prompt is hidden (#4736)
+  * `alt-j` moves below the bottom of the list to an invalid position (#4761)
   * Select first user menu item matching condition, not second (#4555)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
   * mcedit: segfault after pressing Shift+F4 (#4650)
