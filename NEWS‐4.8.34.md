@@ -17,11 +17,11 @@ During this release cycle, we migrated our development infrastructure from the T
   * Remove "Display bits" dialog (#1612)
   * Add about box for `mc` and show display info there (#4704)
   * Add `SortByVersion` keymap entry (#4695)
+  * Add `mc-wrapper` for `fish` shell (#4726)
+  * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
+  * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling by default and fix background color (#4685)
-  * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
-  * Add `mc-wrapper` for fish shell (#4726)
-  * strutil: use signed type for string length (#4706)
 
 ### VFS
 
@@ -31,13 +31,14 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Editor
 
+  * Add menu item to toggle right margin (#4683)
   * Update RPM SPEC file syntax highlighting (#4638)
+  * sh.syntax: add umask and move more commands to built-in shell command list (#4765)
+  * Highlight `meson_options.txt` as `meson.build` (#4660)
   * Add new syntax highlighting rules:
       - APKBUILD (Alpine package build script) (#4637)
       - Mutt config files (#4645)
       - Turtle RDF (#4644)
-  * Highlight `meson_options.txt` as `meson.build` (#4660)
-  * Add menu item to toggle right margin (#4683)
 
 ### Viewer
 
@@ -51,16 +52,16 @@ During this release cycle, we migrated our development infrastructure from the T
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
   * Implement online man pages rendering and extend linter (#4666, #4691)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
-  * Various fixes to shipped skins (#4684)
-  * Create a skin repository (#2147)
   * Fix and clarify description of user menu macros (#4734)
+  * Create a skin repository (#2147)
+  * Various fixes to shipped skins (#4684)
   * Update `.gitignore` patterns (#4728)
 
 ### Fixes
 
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
-  * Leaking of %pkglibexecdir% into man pages in some cases (#4729)
+  * Leaking of `%pkglibexecdir%` into man pages in some cases (#4729)
   * Patterns in mc's configuration files are assumed to be in ASCII character set (#4665)
   * mc doesn't fully resize itself if reading directory while terminal's resized (#4630)
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
@@ -75,10 +76,10 @@ During this release cycle, we migrated our development infrastructure from the T
   * Select first user menu item matching condition, not second (#4555)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
   * mcedit: segfault after pressing Shift+F4 (#4650)
+  * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
   * mcedit: anchored regex line matching inconsistencies (#4072, #4751)
   * mcedit: fix basic heredoc highlighting for shell syntax (#4715)
-  * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: file is marked as modified if a user_menu item executes but doesn't modify that file (#4733)
   * mcview: show compressed empty files (#4741)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
