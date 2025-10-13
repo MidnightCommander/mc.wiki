@@ -34,6 +34,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Add menu item to toggle right margin (#4683)
   * Update RPM SPEC file syntax highlighting (#4638)
   * sh.syntax: add umask and move more commands to built-in shell command list (#4765)
+  * php.syntax: add missed magic constants (#4785)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
   * Add new syntax highlighting rules:
       - APKBUILD (Alpine package build script) (#4637)
