@@ -40,9 +40,11 @@ During this release cycle, we migrated our development infrastructure from the T
     - update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
   * Add new syntax highlighting rules:
-      - APKBUILD (Alpine package build script) (#4637)
-      - Mutt config files (#4645)
-      - Turtle RDF (#4644)
+    - APKBUILD (Alpine package build script) (#4637)
+    - Configuration files (conf/cnf) (#4788)
+    - Dokerfile (#4788)
+    - Mutt config files (#4645)
+    - Turtle RDF (#4644)
 
 ### Viewer
 
