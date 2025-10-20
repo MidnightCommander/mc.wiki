@@ -66,6 +66,7 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Fixes
 
+  * Sporadic lockups upon directory change due to subshell on macOS (#4071)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
   * Leaking of `%pkglibexecdir%` into man pages in some cases (#4729)
