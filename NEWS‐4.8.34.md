@@ -96,3 +96,4 @@ During this release cycle, we migrated our development infrastructure from the T
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
   * tty: mouse clicks don't work when built with ncurses 6 (#4144 / #4796)
+  * tty: fix build with ncurses-5.9 (#4800)
