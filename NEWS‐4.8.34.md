@@ -83,6 +83,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * `alt-j` moves below the bottom of the list to an invalid position (#4761)
   * Select first user menu item matching condition, not second (#4555)
   * Clearing of the panel and input line history is not saved (#4783)
+  * Wrong CWD of current panel after call of directory history of other panel (#4807)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
