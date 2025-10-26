@@ -66,6 +66,7 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Fixes
 
+  * FTBFS with ncurses-5.9 (#4800)
   * Sporadic lockups upon directory change due to subshell on macOS (#4071)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
@@ -97,4 +98,3 @@ During this release cycle, we migrated our development infrastructure from the T
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
   * tty: mouse clicks don't work when built with ncurses 6 (#4144 / #4796)
-  * tty: fix build with ncurses-5.9 (#4800)
