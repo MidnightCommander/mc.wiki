@@ -63,6 +63,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Create a skin repository (#2147)
   * Various fixes to shipped skins (#4684)
   * Update `.gitignore` patterns (#4728)
+  * Website: home page typo (#4827)
 
 ### Fixes
 
