@@ -68,7 +68,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Bump actions/checkout from 4 to 5 (#4757)
     - Bump actions/checkout from 3 to 4 (#4656)
   * Website
-    - Fix a typo on the home page (#4827)
+    - Fix typo on the home page (#4827)
     - Add reference to the in-tree documentation (#4828)
 
 ### Fixes
