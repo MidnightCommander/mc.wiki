@@ -58,11 +58,15 @@ During this release cycle, we migrated our development infrastructure from the T
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
   * Implement online man pages rendering and extend linter (#4666, #4691)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
-  * Bump actions/github-script from 7 to 8 (#4776)
   * Fix and clarify description of user menu macros (#4734)
   * Create a skin repository (#2147)
   * Various fixes to shipped skins (#4684)
-  * Update `.gitignore` patterns (#4728)
+  * Repository
+    - Update `.gitignore` patterns (#4728)
+    - Bump actions/github-script from 7 to 8 (#4776)
+    - Bump actions/download-artifact from 4 to 5 (#4758)
+    - Bump actions/checkout from 4 to 5 (#4757)
+    - Bump actions/checkout from 3 to 4 (#4656)
   * Website
     - Fix a typo on the home page (#4827)
     - Add reference to the in-tree documentation (#4828)
