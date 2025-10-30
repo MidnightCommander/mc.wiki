@@ -41,6 +41,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Highlight `meson_options.txt` as `meson.build` (#4660)
   * Add new syntax highlighting rules:
     - APKBUILD (Alpine package build script) (#4637)
+    - Caddyfile (#4840)
     - Configuration files (conf/cnf) (#4788)
     - Dokerfile (#4788)
     - Mutt config files (#4645)
