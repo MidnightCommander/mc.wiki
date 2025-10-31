@@ -22,6 +22,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling by default and fix background color (#4685)
+  * Panelize: document and extend to results of external panelize (#3767 / #4839)
 
 ### VFS
 
