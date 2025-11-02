@@ -67,6 +67,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
     - Bump actions/download-artifact from 4 to 5 (#4758)
+    - Bump actions/download-artifact from 5 to 6 (#4849)
     - Bump actions/checkout from 4 to 5 (#4757)
     - Bump actions/checkout from 3 to 4 (#4656)
   * Website
