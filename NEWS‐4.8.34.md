@@ -109,6 +109,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcedit: fix basic heredoc highlighting for shell syntax (#4715)
   * mcedit: file is marked as modified if a user_menu item executes but doesn't modify that file (#4733)
   * mcview: show compressed empty files (#4741)
+  * extfs: fix quoting in uwim and other extfs scripts (#4842)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
   * vfs: patchfs doesn't work  for `Z`, `xz` & `zst` compressed diffs (#4707)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
