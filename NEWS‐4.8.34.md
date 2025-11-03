@@ -11,9 +11,9 @@ During this release cycle, we migrated our development infrastructure from the T
   * Remove support for PCRE and PCRE2 search engines (#4655)
   * Remove configure option --enable-charset/--disable-charset, Charsets are enabled permanently (#4674)
   * Rework building with NCurses (#3628):
-      - remove `--with-screen=ncursesw`
-      - `ncursesw` is preferred over `ncurses`
-      - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
+    - remove `--with-screen=ncursesw`
+    - `ncursesw` is preferred over `ncurses`
+    - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
   * Remove "Display bits" dialog (#1612)
   * Add about box for `mc` and show display info there (#4704)
   * Add `SortByVersion` keymap entry (#4695)
@@ -23,11 +23,13 @@ During this release cycle, we migrated our development infrastructure from the T
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling by default and fix background color (#4685)
   * Panelize: document and extend to results of external panelize (#3767 / #4839)
+  * Subshell integration
+    - Query command and cursor position in one step (#4810 / #4856)
 
 ### VFS
 
   * Support for SquashFS in extfs (#3147)
-      - `usqfs` parser ignored first 4 lines of the file listing (#4678)
+    - `usqfs` parser ignored first 4 lines of the file listing (#4678)
   * Support browsing Android packages (APK) in mc.ext (#4711)
 
 ### Editor
