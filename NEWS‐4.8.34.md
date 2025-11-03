@@ -25,6 +25,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Panelize: document and extend to results of external panelize (#3767 / #4839)
   * Subshell integration
     - Query command and cursor position in one step (#4810 / #4856)
+    - Cleanups and test fixes for the latest macOS (#4634 / #4853)
 
 ### VFS
 
