@@ -24,8 +24,9 @@ During this release cycle, we migrated our development infrastructure from the T
   * Enable filename scrolling by default and fix background color (#4685)
   * Panelize: document and extend to results of external panelize (#3767 / #4839)
   * Subshell integration
+    - Drop support for bash 1.x (#4793)
     - Query command and cursor position in one step (#4810 / #4856)
-    - Cleanups and test fixes for the latest macOS (#4634 / #4853)
+    - Cleanups and test fixes for the latest macOS (#4634 / #4853 / #4859)
 
 ### VFS
 
@@ -81,8 +82,6 @@ During this release cycle, we migrated our development infrastructure from the T
 ### Fixes
 
   * FTBFS with ncurses-5.9 (#4800, #4817)
-  * No colored prompt after switching panels off for the first time (#4815)
-  * Sporadic lockups upon directory change due to subshell on macOS (#4071)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
   * Leaking of `%pkglibexecdir%` into man pages in some cases (#4729)
@@ -102,6 +101,10 @@ During this release cycle, we migrated our development infrastructure from the T
   * Wrong CWD of current panel after call of directory history of other panel (#4807)
   * Position of selected item in the directory history is moved down by one (#4832)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
+  * subshell: broken PS1 prompt when using mksh (#4824)
+  * subshell: no colored prompt after switching panels off for the first time (#4815)
+  * subshell: sporadic lockups upon directory change due to subshell on macOS (#4071)
+  * subshell: mc overrides user prompt for tcsh (#3792)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
