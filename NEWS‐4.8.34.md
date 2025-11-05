@@ -114,6 +114,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcview: show compressed empty files (#4741)
   * extfs: fix quoting in uwim and other extfs scripts (#4842)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
+  * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
   * vfs: patchfs doesn't work  for `Z`, `xz` & `zst` compressed diffs (#4707)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
