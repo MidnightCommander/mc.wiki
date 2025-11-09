@@ -60,6 +60,7 @@ During this release cycle, we migrated our development infrastructure from the T
 ### Misc
 
   * Code cleanup (#4633, #4748)
+  * cons.saver cleanups (#4847 / #4848 / #4857)
   * Remove obsolete cppcheck & doxygen infrastructure (#4573)
   * Migrate formatter from `indent` to `clang-format` (#4592)
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
