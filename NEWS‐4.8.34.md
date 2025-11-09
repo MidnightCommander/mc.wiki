@@ -110,6 +110,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * subshell: no colored prompt after switching panels off for the first time (#4815)
   * subshell: sporadic lockups upon directory change due to subshell on macOS (#4071)
   * subshell: mc overrides user prompt for tcsh (#3792)
+  * subshell: prompt resynchronizes too late after invalid UTF-8 (#4801 / #4802)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode(#4652)
