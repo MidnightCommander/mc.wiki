@@ -16,6 +16,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
   * Remove "Display bits" dialog (#1612)
   * Add about box for `mc` and show display info there (#4704)
+    - Extract year from translatable copyright message (#4875 / #4876)
   * Add `SortByVersion` keymap entry (#4695)
   * Add `mc-wrapper` for `fish` shell (#4726)
   * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
