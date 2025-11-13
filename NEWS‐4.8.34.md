@@ -73,6 +73,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Recognize TERM "*-direct" values as True Color-capable (#4137)
     - Create a skin repository (#2147)
     - Various fixes to shipped skins (#4684)
+    - Fix editor's replacement character color in some skins (#4871 / #4877)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
