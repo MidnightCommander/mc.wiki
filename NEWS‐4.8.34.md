@@ -126,6 +126,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
   * vfs: patchfs doesn't work  for `Z`, `xz` & `zst` compressed diffs (#4707)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
+  * vfs: uarj: fix broken arj support (#4882)
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
   * tty: mouse clicks don't work when built with ncurses 6 (#4144 / #4796)
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
