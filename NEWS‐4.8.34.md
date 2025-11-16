@@ -109,6 +109,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Wrong CWD of current panel after call of directory history of other panel (#4807)
   * Position of selected item in the directory history is moved down by one (#4832)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
+  * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
   * subshell: broken PS1 prompt when using mksh (#4824)
   * subshell: no colored prompt after switching panels off for the first time (#4815)
