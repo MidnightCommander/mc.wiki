@@ -76,6 +76,12 @@ During this release cycle, we migrated our development infrastructure from the T
     - Create a skin repository (#2147)
     - Various fixes to shipped skins (#4684)
     - Fix editor's replacement character color in some skins (#4871 / #4877)
+    - Support double frame characters in ncurses (#3158)
+    - No longer bolden single frame characters in ncurses when double frame is unavailable (#4860)
+    - Fall back to single frames or ASCII characters if the Unicode characters aren't available in the 8-bit locale (#4799)
+    - Make frame characters work in PuTTY with UTF-8 encoding out of the box (#3820)
+    - Demonstrate rounded corners and dashed lines in the sand256 skin
+    - Respect "--stickchars" in the help page's big logo (#4301)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
