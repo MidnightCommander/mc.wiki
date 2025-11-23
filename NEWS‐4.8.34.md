@@ -31,6 +31,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Drop support for bash 1.x (#4793)
     - Query command and cursor position in one step (#4810 / #4856)
     - Cleanups and test fixes for the latest macOS (#4634 / #4853 / #4859)
+  * Faster "Find file" by using d_type, if available (#4891)
 
 ### VFS
 
