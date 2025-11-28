@@ -86,6 +86,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Make frame characters work in PuTTY with UTF-8 encoding out of the box (#3820)
     - Demonstrate rounded corners and dashed lines in the sand256 skin
     - Respect "--stickchars" in the help page's big logo (#4301)
+    - New keywords "dselnormal" and "dselfocus" for listbox's selected entry (#3160)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
