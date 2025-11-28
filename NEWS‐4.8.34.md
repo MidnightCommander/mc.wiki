@@ -72,6 +72,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Implement online man pages rendering and extend linter (#4666, #4691)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
   * Fix and clarify description of user menu macros (#4734)
+  * Improved padding in pulldown menus (#4911)
   * Skins
     - Add true color support with ncurses (#4821)
     - Recognize TERM "*-direct" values as True Color-capable (#4137)
