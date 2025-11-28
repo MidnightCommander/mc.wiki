@@ -73,6 +73,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
   * Fix and clarify description of user menu macros (#4734)
   * Improved padding in pulldown menus (#4911)
+  * More balanced column widths in brief listing mode (#4906)
   * Skins
     - Add true color support with ncurses (#4821)
     - Recognize TERM "*-direct" values as True Color-capable (#4137)
