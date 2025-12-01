@@ -87,6 +87,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Demonstrate rounded corners and dashed lines in the sand256 skin
     - Respect "--stickchars" in the help page's big logo (#4301)
     - New keywords "dselnormal" and "dselfocus" for listbox's selected entry (#3160, #4915)
+    - Don't highlight non-functioning menu hotkeys when a menu is dropped down (#4920)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
