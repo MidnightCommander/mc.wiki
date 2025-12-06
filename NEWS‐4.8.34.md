@@ -138,6 +138,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcedit: character code in header bar weirdnesses (#4870 / #4897)
   * mcedit: skipped trailing spaces in the last short line in the copied/moved column (#4894)
   * mcview: show compressed empty files (#4741)
+  * mcview, mcdiff: fix clicking on the Help button (#4927)
   * extfs: fix quoting in uwim and other extfs scripts (#4842)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
