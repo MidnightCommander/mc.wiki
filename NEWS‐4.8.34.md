@@ -121,6 +121,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * `alt-j` moves below the bottom of the list to an invalid position (#4761)
   * Select first user menu item matching condition, not second (#4555)
   * Clearing of the panel and input line history is not saved (#4783)
+  * The command line history is deleted when file panel is switched to file list mode from any other one (#4919)
   * Wrong CWD of current panel after call of directory history of other panel (#4807)
   * Position of selected item in the directory history is moved down by one (#4832)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
