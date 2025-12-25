@@ -33,6 +33,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Cleanups and test fixes for the latest macOS (#4634 / #4853 / #4859)
   * Faster "Find file" by using d_type, if available (#4891)
   * Column separator vertical lines now extend to touch the outer frame (#2109)
+  * Add heic, heif and hif image support (#4923)
 
 ### VFS
 
