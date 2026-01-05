@@ -61,6 +61,8 @@ During this release cycle, we migrated our development infrastructure from the T
 
 ### Viewer
 
+  * Handle bold underlined text in manual pages (#3531)
+
 ### Diff viewer
 
 ### Misc
