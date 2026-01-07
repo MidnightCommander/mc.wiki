@@ -129,6 +129,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * The command line history is deleted when file panel is switched to file list mode from any other one (#4919, #4944)
   * Wrong CWD of current panel after call of directory history of other panel (#4807)
   * Position of selected item in the directory history is moved down by one (#4832)
+  * Button bar not updated when switching away from Quick view (#4940)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
   * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
