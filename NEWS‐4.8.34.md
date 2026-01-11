@@ -34,6 +34,8 @@ During this release cycle, we migrated our development infrastructure from the T
   * Faster "Find file" by using d_type, if available (#4891)
   * Column separator vertical lines now extend to touch the outer frame (#2109)
   * Add heic, heif and hif image support (#4923)
+  * Quick view panel: add title (#4948)
+  * Tree panel: change title color to indicate the panel activity (#4948)
 
 ### VFS
 
