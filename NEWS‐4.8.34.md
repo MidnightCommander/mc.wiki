@@ -96,6 +96,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Don't highlight non-functioning menu hotkeys when a menu is dropped down (#4920)
     - Replace `hiddenfiles-show-char` in featured skins with middot (#1808 / #4949)
     - Documentation updated and moved to a separate README (#4896)
+    - Only list skin filenames ending in ".ini" in the skin selector (#4952)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
