@@ -145,6 +145,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * subshell: fix entering directories with long path (#4480)
   * subshell: read from pty in nonblocking mode (#4780)
   * subshell: fix slow startup in various circumstances (#4548, #4625)
+  * wrapper: invoke external rm command avoiding shell alias or function (#4883)
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
   * tty: mouse clicks don't work when built with ncurses 6 (#4144 / #4796)
   * mcedit: segfault after pressing Shift+F4 (#4650)
