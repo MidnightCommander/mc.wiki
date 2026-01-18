@@ -113,6 +113,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * Website
     - Fix typo on the home page (#4827)
     - Add reference to the in-tree documentation (#4828)
+  * Convert URLs of the manuals to explicit hyperlinks (#4963)
 
 ### Fixes
 
