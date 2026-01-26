@@ -159,7 +159,7 @@ During this release cycle, we migrated our development infrastructure from the T
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode (#4652)
-  * mcedit: anchored regex line matching inconsistencies (#4072, #4751)
+  * mcedit: anchored regex line matching inconsistencies (#4072, #4751, #4966)
   * mcedit: fix basic heredoc highlighting for shell syntax (#4715)
   * mcedit: file is marked as modified if a user_menu item executes but doesn't modify that file (#4733)
   * mcedit: character code in header bar weirdnesses (#4870 / #4897)
