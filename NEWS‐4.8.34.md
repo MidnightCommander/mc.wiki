@@ -99,6 +99,7 @@ During this release cycle, we migrated our development infrastructure from the T
     - Only list skin filenames ending in ".ini" in the skin selector (#4952)
     - Wider skin selector window (#4956)
     - Renamed the [Lines] section to lowercase [lines] (#4954)
+    - Use rgb000 instead of black in the gray-* skins so that it's pitch black no matter the terminal's palette (#4971)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
