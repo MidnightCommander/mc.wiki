@@ -9,11 +9,11 @@ During this release cycle, we migrated our development infrastructure from our T
 ### Core
 
   * Remove support for PCRE and PCRE2 search engines (#4655)
-  * Remove configure option --enable-charset/--disable-charset, Charsets are enabled permanently (#4674)
+  * Remove configure option --enable-charset/--disable-charset, charsets are always enabled (#4674)
   * Rework building with NCurses (#3628):
-    - remove `--with-screen=ncursesw`
     - `ncursesw` is preferred over `ncurses`
-    - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config`
+    - remove `--with-screen=ncursesw`
+    - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config` (NCURSES_LIBS, NCURSES_CFLAGS)
   * Remove "Display bits" dialog (#1612)
   * Add about box for `mc` and show display info there (#4704)
     - Extract year from translatable copyright message (#4875 / #4876)
@@ -22,11 +22,11 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
   * Add support for brotli compression (#4835)
   * Add %v and %V macros to user menu (#4865)
-  * Add xterm-direct* as recognized terminal types (#4899 / #4900)
+  * Add `xterm-direct*` as recognized terminal types (#4899 / #4900)
   * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
-  * Enable filename scrolling by default and fix background color (#4685)
-  * Panelize: document and extend to results of external panelize (#3767 / #4839)
+  * Enable filename scrolling (add default bindings) and fix background color (#4685)
+  * Panelize: allow restoring external panelize and document it (#3767 / #4839)
   * Subshell integration
     - Drop support for bash 1.x (#4793)
     - Query command and cursor position in one step (#4810 / #4856)
@@ -34,7 +34,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Faster "Find file" by using d_type, if available (#4891)
   * Column separator vertical lines now extend to touch the outer frame (#2109)
   * Quick view panel: add title (#4948)
-  * Tree panel: change title color to indicate the panel activity (#4948)
+  * Tree panel: change title color to indicate active panel (#4948)
 
 ### VFS
 
@@ -81,25 +81,25 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add heic, heif and hif image support (#4923)
   * Skins
     - Add true color support with ncurses (#4821)
-    - Recognize TERM "*-direct" values as True Color-capable (#4137)
-    - Create a skin repository (#2147)
+    - Recognize TERM `*-direct` values as True Color-capable (#4137)
+    - Create skin showroom by adopting PHPLego's skin editor repository (#2147)
     - Various fixes to shipped skins (#4684)
     - Fix editor's replacement character color in some skins (#4871 / #4877)
     - Support double frame characters in ncurses (#3158)
     - No longer bolden single frame characters in ncurses when double frame is unavailable (#4860)
     - Fall back to single frames or ASCII characters if the Unicode characters aren't available in the 8-bit locale (#4799)
     - Make frame characters work in PuTTY with UTF-8 encoding out of the box (#3820)
-    - Demonstrate rounded corners and dashed lines in the sand256 skin
+    - Demonstrate rounded corners and dashed lines in the `sand256` skin (#4813)
     - Respect "--stickchars" in the help page's big logo (#4301)
     - New keywords "dselnormal" and "dselfocus" for listbox's selected entry (#3160, #4915)
     - New keywords "*frame" for frame color in various contexts (#4931)
     - Don't highlight non-functioning menu hotkeys when a menu is dropped down (#4920)
     - Replace `hiddenfiles-show-char` in featured skins with middot (#1808 / #4949)
     - Documentation updated and moved to a separate README (#4896)
-    - Only list skin filenames ending in ".ini" in the skin selector (#4952)
+    - Only list skin filenames ending in `.ini` in the skin selector (#4952)
     - Wider skin selector window (#4956)
-    - Renamed the [Lines] section to lowercase [lines] (#4954)
-    - Use rgb000 instead of black in the gray-* skins so that it's pitch black no matter the terminal's palette (#4971)
+    - Rename the `[Lines]` section to lowercase `[lines]` (#4954)
+    - Use `rgb000` instead of black in the `gray-*` skins so that it's pitch black no matter the terminal's palette (#4971)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
@@ -130,7 +130,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Segfault when dragging mouse in half-empty panel (#4651)
   * Fails to read directory if resized while external editor was running (#4636, #4673, #4712)
   * File name in the error message is elided (#4661)
-  * Condition on USE_STATVFS in filegui.c desynchronized with one in mc-get-fs-info.m4 (#4664)
+  * Condition on USE_STATVFS in `filegui.c` desynchronized with one in `mc-get-fs-info.m4` (#4664)
   * Incorrect kitty keyboard protocol parsing of Ctrl-O (#4663)
   * Right arrow on file in Lynx-like motion mode works like Tab if command prompt is hidden (#4736)
   * `alt-j` moves below the bottom of the list to an invalid position (#4761)
@@ -154,9 +154,9 @@ During this release cycle, we migrated our development infrastructure from our T
   * subshell: fix entering directories with long path (#4480)
   * subshell: read from pty in nonblocking mode (#4780)
   * subshell: fix slow startup in various circumstances (#4548, #4625)
-  * wrapper: invoke external rm command avoiding shell alias or function (#4883)
+  * wrappers: invoke external `rm` command avoiding shell alias or function (#4883)
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
-  * tty: mouse clicks don't work when built with ncurses 6 (#4144 / #4796)
+  * tty: mouse clicks don't work when built with ncurses-6 (#4144 / #4796)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode (#4652)
@@ -171,7 +171,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * vfs: extfs: fix quoting in uwim and other extfs scripts (#4842)
-  * vfs: patchfs doesn't work  for `Z`, `xz` & `zst` compressed diffs (#4707)
+  * vfs: patchfs doesn't work for `Z`, `xz` & `zst` compressed diffs (#4707)
   * vfs: uarj: fix broken arj support (#4882)
   * vfs: ualz: fix broken alz support (#4886)
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
