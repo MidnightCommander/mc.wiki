@@ -1,7 +1,7 @@
 ## Core
 
 - [ ] `--enable-mclib`
-- [x] `--enable-charset`
+- [x] `--enable-charset` (#4674)
 - [ ] `--disable-subshell`
   - Instead, add a setting.
 - [ ] `undelfs` (#4965) - #4979
