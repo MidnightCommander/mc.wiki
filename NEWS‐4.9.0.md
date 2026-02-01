@@ -35,6 +35,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Column separator vertical lines now extend to touch the outer frame (#2109)
   * Quick view panel: add title (#4948)
   * Tree panel: change title color to indicate active panel (#4948)
+  * Remove `torben_fj_mode` panel navigation strategy (#4978)
 
 ### VFS
 
