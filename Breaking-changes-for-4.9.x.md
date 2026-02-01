@@ -5,9 +5,11 @@
 * `--disable-subshell`
   - Instead, add a setting.
 * `undelfs` (#4965)
+* `a1` and `c1` keys (#4317)
 * `torben_fj_mode`
-
+* `reset_hp_softkeys`
 * User friendly representation of shortcut keys (#3087)
+* QNX "support"
 
 ## Skins
 
