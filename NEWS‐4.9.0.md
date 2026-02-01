@@ -116,6 +116,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - Fix typo on the home page (#4827)
     - Add reference to the in-tree documentation (#4828)
   * Convert URLs of the manuals to explicit hyperlinks (#4963)
+  * Clarify 'Reverse files only' and add 'Invert selection' to the manual (#4902 / #4918)
 
 ### Fixes
 
