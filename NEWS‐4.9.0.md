@@ -37,6 +37,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Tree panel: change title color to indicate active panel (#4948)
   * Remove `torben_fj_mode` panel navigation strategy (#4978)
   * Remove `--colors` command line option and `MC_COLOR_TABLE` environment variable (#4908)
+  * Remove `S-Lang`-only resetting of softkeys for extinct HP terminals (#4983)
 
 ### VFS
 
