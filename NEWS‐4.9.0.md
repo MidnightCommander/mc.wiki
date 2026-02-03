@@ -180,3 +180,4 @@ During this release cycle, we migrated our development infrastructure from our T
   * vfs: uarj: fix broken arj support (#4882)
   * vfs: ualz: fix broken alz support (#4886)
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
+  * Suppress printing last `pwd` with `-P` only for `S-F10` (#4834)
