@@ -44,6 +44,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Support for SquashFS in extfs (#3147)
     - `usqfs` parser ignored first 4 lines of the file listing (#4678)
   * Support browsing Android packages (APK) in mc.ext (#4711)
+  * Add extension-based fallbacks for handling JAR and WAR files to mc.ext (#4861 / #4862)
 
 ### Editor
 
