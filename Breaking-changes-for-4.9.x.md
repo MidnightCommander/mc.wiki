@@ -11,6 +11,7 @@
 - [x] `reset_hp_softkeys` (#4983)
 - [ ] User friendly representation of shortcut keys (#3087)
 - [ ] QNX "support"
+- [ ] Remove `fast_refresh` (#4992)
 
 ## Skins
 
