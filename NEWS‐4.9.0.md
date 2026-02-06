@@ -106,6 +106,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - Rename the `[Lines]` section to lowercase `[lines]` (#4954)
     - Use `rgb000` instead of black in the `gray-*` skins so that it's pitch black no matter the terminal's palette (#4971)
     - Fix and rework the hardwired black and white skin of `mc -b` (#3023, #4985)
+    - Add `[filehighlight]` `_default_` color (#4996)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
