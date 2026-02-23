@@ -100,6 +100,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - New keywords `dselnormal` and `dselfocus` for listbox's selected entry (#3160, #4915)
     - New keywords `*frame` for frame color in various contexts (#4931)
     - New keywords `hintbar`, `shellprompt` and `commandline` for a fully skinnable UI (#4974)
+    - Add `[filehighlight]` `_default_` color (#4996)
     - Don't highlight non-functioning menu hotkeys when a menu is dropped down (#4920)
     - Replace `hiddenfiles-show-char` in featured skins with middot (#1808 / #4949)
     - Documentation updated and moved to a separate README (#4896)
@@ -108,7 +109,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - Rename the `[Lines]` section to lowercase `[lines]` (#4954)
     - Use `rgb000` instead of black in the `gray-*` skins so that it's pitch black no matter the terminal's palette (#4971)
     - Fix and rework the hardwired black and white skin of `mc -b` (#3023, #4985)
-    - Add `[filehighlight]` `_default_` color (#4996)
+    - Support the `NO_COLOR` environment variable (#5004)
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
