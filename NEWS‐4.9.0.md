@@ -139,7 +139,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Clicking on the panel sort order indicator resets ordering by first column (#4647)
   * `ctrl-x ctr-t` doesn't copy selected file on other panel to command line (#4716)
   * Segfault when dragging mouse in half-empty panel (#4651)
-  * Fails to read directory if resized while external editor was running (#4636, #4673, #4712)
+  * Fails to read directory if resized while external editor was running (#4636, #4673, #4712, #5031)
   * File name in the error message is elided (#4661)
   * Condition on USE_STATVFS in `filegui.c` desynchronized with one in `mc-get-fs-info.m4` (#4664)
   * Incorrect kitty keyboard protocol parsing of Ctrl-O (#4663)
