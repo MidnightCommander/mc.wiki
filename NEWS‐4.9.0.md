@@ -116,6 +116,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - Bump actions/download-artifact from 4 to 5 (#4758)
     - Bump actions/download-artifact from 5 to 6 (#4849)
     - Bump actions/download-artifact from 6 to 7 (#4936)
+    - Bump actions/download-artifact from 7 to 8 (#5033)
     - Bump actions/upload-artifact from 4 to 5 (#4850)
     - Bump actions/upload-artifact from 5 to 6 (#4937)
     - Bump actions/upload-artifact from 6 to 7 (#5032)
