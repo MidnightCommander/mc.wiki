@@ -52,12 +52,6 @@ During this release cycle, we migrated our development infrastructure from our T
 
   * Add menu item to toggle right margin (#4683)
   * Update RPM SPEC file syntax highlighting (#4638)
-  * sh.syntax: add umask and move more commands to built-in shell command list (#4765)
-  * php.syntax
-    - add missed magic constants (#4785)
-    - grep real list of core reserved constants from documentation (#4786)
-    - update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
-    - add missing words and sorting lines alphabetically (#5057)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
   * Add new syntax highlighting rules:
     - APKBUILD (Alpine package build script) (#4637)
@@ -66,6 +60,14 @@ During this release cycle, we migrated our development infrastructure from our T
     - Dokerfile (#4788)
     - Mutt config files (#4645)
     - Turtle RDF (#4644)
+  * Update syntax highlighting rules:
+    - sh.syntax:
+      - add umask and move more commands to built-in shell command list (#4765)
+    - php.syntax:
+      - add missed magic constants (#4785)
+      - grep real list of core reserved constants from documentation (#4786)
+      - update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
+      - add missing words and sorting lines alphabetically (#5057)
 
 ### Viewer
 
