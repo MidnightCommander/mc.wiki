@@ -57,6 +57,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - add missed magic constants (#4785)
     - grep real list of core reserved constants from documentation (#4786)
     - update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
+    - add missing words and sorting lines alphabetically (#5057)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
   * Add new syntax highlighting rules:
     - APKBUILD (Alpine package build script) (#4637)
