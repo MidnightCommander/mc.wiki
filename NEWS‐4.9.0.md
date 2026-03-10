@@ -194,3 +194,4 @@ During this release cycle, we migrated our development infrastructure from our T
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
   * Suppress printing last `pwd` with `-P` only for `S-F10` (#4834)
   * Remove escaping from dashes in help section titles (#5050)
+  * Help window: Add left padding, remove double spacing from help text (#5040)
