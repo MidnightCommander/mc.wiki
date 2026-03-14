@@ -182,6 +182,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * mcedit: file is marked as modified if a user_menu item executes but doesn't modify that file (#4733)
   * mcedit: character code in header bar weirdnesses (#4870 / #4897)
   * mcedit: skipped trailing spaces in the last short line in the copied/moved column (#4894)
+  * mcedit: fix 'insert control code' function (#4872, #4873, #4874, #5054)
   * mcview: show compressed empty files (#4741)
   * mcview, mcdiff: fix clicking on the Help button (#4927)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
@@ -196,3 +197,5 @@ During this release cycle, we migrated our development infrastructure from our T
   * Remove escaping from dashes in help section titles (#5050)
   * Help window: Add left padding, remove double spacing from help text (#5040)
   * Menu: Don't execute the focused action when clicking on a separator line (#5062)
+
+
