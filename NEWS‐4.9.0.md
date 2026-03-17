@@ -174,6 +174,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * tty: TIOCSWINSZ ioctl loses extended pixel sizes (#4443 / #4797)
   * tty: mouse clicks don't work when built with ncurses-6 (#4144 / #4796)
   * tty: Allow more than 128 or 256 color pairs (#5018)
+  * tty: Allocate fewer ncurses color pairs so that we don't run out of them on 8-color terminals (#5020)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
   * mcedit: wrong jumping to the bottom of screen in non-fullscreen mode (#4652)
