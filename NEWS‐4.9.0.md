@@ -198,5 +198,6 @@ During this release cycle, we migrated our development infrastructure from our T
   * Remove escaping from dashes in help section titles (#5050)
   * Help window: Add left padding, remove double spacing from help text (#5040)
   * Menu: Don't execute the focused action when clicking on a separator line (#5062)
+  * Fix incorrect disabling of widgets in the Configuration dialog (#5087)
 
 
