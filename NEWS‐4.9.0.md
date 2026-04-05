@@ -9,7 +9,7 @@ During this release cycle, we migrated our development infrastructure from our T
 ### Core
 
   * Remove support for PCRE and PCRE2 search engines (#4655)
-  * Remove configure option --enable-charset/--disable-charset, charsets are always enabled (#4674)
+  * Remove configure option `--enable-charset` / `--disable-charset`, charsets are always enabled (#4674)
   * Rework building with NCurses (#3628):
     - `ncursesw` is preferred over `ncurses`
     - remove `--with-screen=ncursesw`
@@ -21,7 +21,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add `mc-wrapper` for `fish` shell (#4726)
   * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
   * Add support for brotli compression (#4835)
-  * Add %v and %V macros to user menu (#4865)
+  * Add `%v` and `%V` macros to user menu (#4865)
   * Add `xterm-direct*` as recognized terminal types (#4899 / #4900)
   * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
@@ -99,7 +99,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - Fall back to single frames or ASCII characters if the Unicode characters aren't available in the 8-bit locale (#4799)
     - Make frame characters work in PuTTY with UTF-8 encoding out of the box (#3820)
     - Demonstrate rounded corners and dashed lines in the `sand256` skin (#4813)
-    - Respect "--stickchars" in the help page's big logo (#4301)
+    - Respect `--stickchars` in the help page's big logo (#4301)
     - New keywords `dselnormal` and `dselfocus` for listbox's selected entry (#3160, #4915)
     - New keywords `*frame` for frame color in various contexts (#4931)
     - New keywords `hintbar`, `shellprompt` and `commandline` for a fully skinnable UI (#4974)
@@ -199,6 +199,6 @@ During this release cycle, we migrated our development infrastructure from our T
   * Help window: Add left padding, remove double spacing from help text (#5040)
   * Menu: Don't execute the focused action when clicking on a separator line (#5062)
   * Fix incorrect disabling of widgets in the Configuration dialog (#5087)
-  * Do not show color warning with --nocolor (#4981 / #5081)
+  * Do not show color warning with `--nocolor` (#4981 / #5081)
 
 
