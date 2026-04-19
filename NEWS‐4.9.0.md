@@ -136,6 +136,7 @@ During this release cycle, we migrated our development infrastructure from our T
 
 ### Fixes
 
+  * doc: minor fix to the Spanish man page (#5094)
   * FTBFS with ncurses-5.9 (#4800, #4817)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
