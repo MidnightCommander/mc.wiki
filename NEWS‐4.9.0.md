@@ -23,6 +23,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add support for brotli compression (#4835)
   * Add `%v` and `%V` macros to user menu (#4865)
   * Add `xterm-direct*` as recognized terminal types (#4899 / #4900)
+  * Add file cloning support for FreeBSD, Solaris and macOS (#4991 / #5082 / #5083)
   * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling (add default bindings) and fix background color (#4685)
