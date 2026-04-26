@@ -20,7 +20,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add `SortByVersion` keymap entry (#4695)
   * Add `mc-wrapper` for `fish` shell (#4726)
   * Add option "Preserve ext2 attributes" for copy/move file operations (#4688)
-  * Add support for brotli compression (#4835)
+  * Add support for brotli compression (#4835, #5100 / #5101)
   * Add `%v` and `%V` macros to user menu (#4865)
   * Add `xterm-direct*` as recognized terminal types (#4899 / #4900)
   * Add file cloning support for FreeBSD, Solaris and macOS (#4991 / #5082 / #5083)
