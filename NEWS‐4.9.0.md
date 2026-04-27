@@ -189,6 +189,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * mcedit: skipped trailing spaces in the last short line in the copied/moved column (#4894)
   * mcedit: fix 'insert control code' function (#4872, #4873, #4874, #5054)
   * mcview: show compressed empty files (#4741)
+  * mcview: fix segfault due to parse mode error format mismatch (#5103 / #5105)
   * mcview, mcdiff: fix clicking on the Help button (#4927)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
