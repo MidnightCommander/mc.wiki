@@ -117,6 +117,8 @@ During this release cycle, we migrated our development infrastructure from our T
     - Use `rgb000` instead of black in the `gray-*` skins so that it's pitch black no matter the terminal's palette (#4971)
     - Fix and rework the hardwired black and white skin of `mc -b` (#3023, #4985)
     - Support the `NO_COLOR` environment variable (#5004)
+    - Add new Tokyo Night truecolor skin (#5114)
+
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
