@@ -59,19 +59,21 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add eTS and JSON5 syntax highlighting (#5090)
   * Add new syntax highlighting rules:
     - APKBUILD (Alpine package build script) (#4637)
+    - BNF / META II / TREE-META (#5091)
     - Caddyfile (#4840)
     - Configuration files (conf/cnf) (#4788)
     - Dokerfile (#4788)
     - Mutt config files (#4645)
     - Turtle RDF (#4644)
   * Update syntax highlighting rules:
-    - sh.syntax:
-      - Add umask and move more commands to built-in shell command list (#4765)
+    - j.syntax (#5091)
     - php.syntax:
       - Add missed magic constants (#4785)
       - Grep real list of core reserved constants from documentation (#4786)
       - Update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
       - Add missing words and sorting lines alphabetically (#5057)
+    - sh.syntax:
+      - Add umask and move more commands to built-in shell command list (#4765)
 
 ### Viewer
 
@@ -118,7 +120,6 @@ During this release cycle, we migrated our development infrastructure from our T
     - Fix and rework the hardwired black and white skin of `mc -b` (#3023, #4985)
     - Support the `NO_COLOR` environment variable (#5004)
     - Add new Tokyo Night truecolor skin (#5114)
-
   * Repository
     - Update `.gitignore` patterns (#4728)
     - Bump actions/github-script from 7 to 8 (#4776)
