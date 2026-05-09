@@ -137,9 +137,10 @@ During this release cycle, we migrated our development infrastructure from our T
 
 ### Fixes
 
+  * FTBFS with ncurses-5.9 (#4800, #4817)
+  * FTBFS due to C23 string function prototype changes (#5113)
   * doc: fixes to English, Spanish, Polish and Russian man pages (#5094, #5095, #5096, #5097, #5098, #5099)
   * doc: improve syntax documentation for mcedit (#3734, #5077)
-  * FTBFS with ncurses-5.9 (#4800, #4817)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
   * Leaking of `%pkglibexecdir%` into man pages in some cases (#4729)
