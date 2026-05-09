@@ -12,8 +12,8 @@ During this release cycle, we migrated our development infrastructure from our T
   * Remove configure option `--enable-charset` / `--disable-charset`, charsets are always enabled (#4674)
   * Rework building with NCurses (#3628):
     - `ncursesw` is preferred over `ncurses`
-    - remove `--with-screen=ncursesw`
-    - search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config` (NCURSES_LIBS, NCURSES_CFLAGS)
+    - Remove `--with-screen=ncursesw`
+    - Search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config` (NCURSES_LIBS, NCURSES_CFLAGS)
   * Remove "Display bits" dialog (#1612)
   * Add about box for `mc` and show display info there (#4704)
     - Extract year from translatable copyright message (#4875 / #4876)
@@ -48,6 +48,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Support browsing Android packages (APK) in mc.ext (#4711)
   * Add extension-based fallbacks for handling JAR and WAR files to mc.ext (#4861 / #4862)
   * Remove obsolete VFS for defunct Bad Penguin Linux distro packages (#4965 / #5013)
+  * ftpfs: add MFMT support to preserve file modification time (#4456 / #5111)
 
 ### Editor
 
@@ -64,12 +65,12 @@ During this release cycle, we migrated our development infrastructure from our T
     - Turtle RDF (#4644)
   * Update syntax highlighting rules:
     - sh.syntax:
-      - add umask and move more commands to built-in shell command list (#4765)
+      - Add umask and move more commands to built-in shell command list (#4765)
     - php.syntax:
-      - add missed magic constants (#4785)
-      - grep real list of core reserved constants from documentation (#4786)
-      - update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
-      - add missing words and sorting lines alphabetically (#5057)
+      - Add missed magic constants (#4785)
+      - Grep real list of core reserved constants from documentation (#4786)
+      - Update cURL, OpenSSL, PostgreSQL and MySQLi functions (#4787)
+      - Add missing words and sorting lines alphabetically (#5057)
 
 ### Viewer
 
