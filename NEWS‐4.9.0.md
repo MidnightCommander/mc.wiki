@@ -47,6 +47,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - `usqfs` parser ignored first 4 lines of the file listing (#4678)
   * Support browsing Android packages (APK) in mc.ext (#4711)
   * Add extension-based fallbacks for handling JAR and WAR files to mc.ext (#4861 / #4862)
+  * Add ddeb/udeb extensions to filehighlight.ini and mc.ext (#5108 / #5109)
   * Remove obsolete VFS for defunct Bad Penguin Linux distro packages (#4965 / #5013)
   * ftpfs: add MFMT support to preserve file modification time (#4456 / #5111)
 
