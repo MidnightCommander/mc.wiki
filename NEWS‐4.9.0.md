@@ -40,6 +40,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Remove `--colors` command line option and `MC_COLOR_TABLE` environment variable (#4908)
   * Remove `S-Lang`-only resetting of softkeys for extinct HP terminals (#4983)
   * Remove the broken `fast_refresh` option (#4992)
+  * Remove unmaintained/unsupported listing format mode editor (#5116 / #5118)
 
 ### VFS
 
