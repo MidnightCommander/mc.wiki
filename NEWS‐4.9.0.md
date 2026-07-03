@@ -134,7 +134,8 @@ During this release cycle, we migrated our development infrastructure from our T
     - Bump actions/upload-artifact from 6 to 7 (#5032)
     - Bump actions/checkout from 3 to 4 (#4656)
     - Bump actions/checkout from 4 to 5 (#4757)
-    - bump actions/checkout from 5 to 6 (#4924)
+    - Bump actions/checkout from 5 to 6 (#4924)
+    - Bump actions/checkout from 6 to 7 (#5131)
     - Adjust hints to suggest reporting bugs to our GitHub tracker (#4972 / #4973)
   * Website
     - Fix typo on the home page (#4827)
