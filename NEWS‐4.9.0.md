@@ -57,8 +57,8 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add menu item to toggle right margin (#4683)
   * Update RPM SPEC file syntax highlighting (#4638)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
-  * Add eTS and JSON5 syntax highlighting (#5090)
   * Add new syntax highlighting rules:
+    - eTS and JSON5 syntax highlighting (#5090)
     - APKBUILD (Alpine package build script) (#4637)
     - BNF / META II / TREE-META (#5091)
     - Caddyfile (#4840)
