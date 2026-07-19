@@ -57,6 +57,9 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add menu item to toggle right margin (#4683)
   * Update RPM SPEC file syntax highlighting (#4638)
   * Highlight `meson_options.txt` as `meson.build` (#4660)
+  * Improve mouse handling (#5127):
+    - select multiple words by dragging the mouse after double click
+    - select multiple lines by dragging the mouse after triple click
   * Add new syntax highlighting rules:
     - eTS and JSON5 syntax highlighting (#5090)
     - APKBUILD (Alpine package build script) (#4637)
