@@ -94,7 +94,6 @@ During this release cycle, we migrated our development infrastructure from our T
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
   * Implement online man pages rendering and extend linter (#4666, #4691)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
-  * Fix and clarify description of user menu macros (#4734)
   * Improved padding in pulldown menus (#4911)
   * More balanced column widths in brief listing mode (#4906)
   * Add heic, heif and hif image support (#4923)
@@ -143,15 +142,16 @@ During this release cycle, we migrated our development infrastructure from our T
   * Website
     - Fix typo on the home page (#4827)
     - Add reference to the in-tree documentation (#4828)
-  * Convert URLs of the manuals to explicit hyperlinks (#4963, #5016)
-  * Clarify 'Reverse files only' and add 'Invert selection' to the manual (#4902 / #4918)
+  * Documentation
+    - Fix and clarify description of user menu macros (#4734)
+    - Improve syntax documentation for mcedit (#3734, #5077)
+    - Convert URLs of the manuals to explicit hyperlinks (#4963, #5016)
+    - Clarify 'Reverse files only' and add 'Invert selection' to the manual (#4902 / #4918)
 
 ### Fixes
 
   * FTBFS with ncurses-5.9 (#4800, #4817)
   * FTBFS due to C23 string function prototype changes (#5113)
-  * doc: fixes to English, Spanish, Polish and Russian man pages (#5094, #5095, #5096, #5097, #5098, #5099)
-  * doc: improve syntax documentation for mcedit (#3734, #5077)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
   * Leaking of `%pkglibexecdir%` into man pages in some cases (#4729)
@@ -217,5 +217,4 @@ During this release cycle, we migrated our development infrastructure from our T
   * Menu: Don't execute the focused action when clicking on a separator line (#5062)
   * Fix incorrect disabling of widgets in the Configuration dialog (#5087)
   * Do not show color warning with `--nocolor` (#4981 / #5081)
-
-
+  * doc: fixes to English, Spanish, Polish and Russian man pages (#5094, #5095, #5096, #5097, #5098, #5099)
