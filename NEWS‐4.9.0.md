@@ -174,6 +174,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Button bar not updated when switching away from Quick view (#4940)
   * Wrong focus state after scrolling in Quick view (#4941)
   * An assertion error when quitting mcview/mcedit (#4969)
+  * Buffer overflow in file extension handler (#5115)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
   * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
