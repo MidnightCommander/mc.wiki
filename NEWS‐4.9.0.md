@@ -201,6 +201,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * mcedit: character code in header bar weirdnesses (#4870 / #4897)
   * mcedit: skipped trailing spaces in the last short line in the copied/moved column (#4894)
   * mcedit: fix 'insert control code' function (#4872, #4873, #4874, #5054)
+  * mcedit: content changed marker overwritten by ellipsis in the window list (#5135)
   * mcview: show compressed empty files (#4741)
   * mcview, mcdiff: fix clicking on the Help button (#4927)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
