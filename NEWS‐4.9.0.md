@@ -41,6 +41,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Remove `S-Lang`-only resetting of softkeys for extinct HP terminals (#4983)
   * Remove the broken `fast_refresh` option (#4992)
   * Remove unmaintained/unsupported listing format mode editor (#5116 / #5118)
+  * Do not intercept 'cd' in compound commands (#73 / #5121)
 
 ### VFS
 
