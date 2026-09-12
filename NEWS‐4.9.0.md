@@ -178,6 +178,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Buffer overflow in file extension handler (#5115)
   * Corrupted files after copy reget (#5138)
   * Clipboard settings being overwritten with empty values on exit (#5146)
+  * Memory leak in external program call function (#5152)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
   * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
