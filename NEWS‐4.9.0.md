@@ -62,13 +62,14 @@ During this release cycle, we migrated our development infrastructure from our T
     - select multiple words by dragging the mouse after double click
     - select multiple lines by dragging the mouse after triple click
   * Add new syntax highlighting rules:
-    - eTS and JSON5 syntax highlighting (#5090)
     - APKBUILD (Alpine package build script) (#4637)
     - BNF / META II / TREE-META (#5091)
     - Caddyfile (#4840)
     - Configuration files (conf/cnf) (#4788)
     - Dokerfile (#4788)
+    - eTS and JSON5 syntax highlighting (#5090)
     - Mutt config files (#4645)
+    - SNMP MIB files (#5166)
     - Turtle RDF (#4644)
   * Update syntax highlighting rules:
     - j.syntax (#5091)
