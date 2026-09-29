@@ -223,4 +223,5 @@ During this release cycle, we migrated our development infrastructure from our T
   * Menu: Don't execute the focused action when clicking on a separator line (#5062)
   * Fix incorrect disabling of widgets in the Configuration dialog (#5087)
   * Do not show color warning with `--nocolor` (#4981 / #5081)
+  * Typo fixes in src/filemanager/file.c (#5167)
   * doc: fixes to English, Spanish, Polish and Russian man pages (#5094, #5095, #5096, #5097, #5098, #5099)
