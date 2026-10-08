@@ -216,6 +216,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * vfs: patchfs doesn't work for `Z`, `xz` & `zst` compressed diffs (#4707)
   * vfs: uarj: fix broken arj support (#4882)
   * vfs: ualz: fix broken alz support (#4886)
+  * vfs: clear stale errno in `local_(open|read)dir` (#5156)
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
   * Suppress printing last `pwd` with `-P` only for `S-F10` (#4834)
   * Remove escaping from dashes in help section titles (#5050)
