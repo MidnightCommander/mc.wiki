@@ -211,6 +211,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * mcview, mcdiff: fix clicking on the Help button (#4927)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
+  * vfs: ftpfs: reconnect on 421 for every command (#2074 / #5175 / #5177)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
   * vfs: extfs: fix quoting in uwim and other extfs scripts (#4842)
   * vfs: patchfs doesn't work for `Z`, `xz` & `zst` compressed diffs (#4707)
