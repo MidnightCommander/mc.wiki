@@ -69,6 +69,7 @@ During this release cycle, we migrated our development infrastructure from our T
     - Configuration files (conf/cnf) (#4788)
     - Dokerfile (#4788)
     - eTS and JSON5 syntax highlighting (#5090)
+    - Jinja2 template syntax highlighting (#5171)
     - Mutt config files (#4645)
     - SNMP MIB files (#5166)
     - Turtle RDF (#4644)
