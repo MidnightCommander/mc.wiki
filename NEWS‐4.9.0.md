@@ -183,6 +183,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Clipboard settings being overwritten with empty values on exit (#5146)
   * Memory leak in external program call function (#5152)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
+  * Fix menu Home and End key bindings (#5181)
   * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
   * subshell: broken PS1 prompt when using mksh (#4824)
