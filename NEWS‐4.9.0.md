@@ -213,6 +213,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * mcview: show compressed empty files (#4741)
   * mcview, mcdiff: fix clicking on the Help button (#4927)
   * vfs: buffer overflow in `vfs_parse_ls_lga` (#4642)
+  * vfs: cpis: integer overflow and memory leak in header parser (#5084 / #5089 / #5117)
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
   * vfs: ftpfs: reconnect on 421 for every command (#2074 / #5175 / #5177)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
