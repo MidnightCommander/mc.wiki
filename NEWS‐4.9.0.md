@@ -183,7 +183,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Corrupted files after copy reget (#5138)
   * Clipboard settings being overwritten with empty values on exit (#5146)
   * Memory leak in external program call function (#5152)
-  * Menubar gets hidden on screen size change (#5184)
+  * Menu becomes invisible after screen resize (#5184)
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
   * Fix menu Home and End key bindings (#5181)
   * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
