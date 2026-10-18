@@ -10,6 +10,7 @@ During this release cycle, we migrated our development infrastructure from our T
 
   * Remove support for PCRE and PCRE2 search engines (#4655)
   * Remove configure option `--enable-charset` / `--disable-charset`, charsets are always enabled (#4674)
+  * Remove `--enable-mclib` configure option (#5188 / #5192)
   * Rework building with NCurses (#3628):
     - `ncursesw` is preferred over `ncurses`
     - Remove `--with-screen=ncursesw`
