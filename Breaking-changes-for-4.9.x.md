@@ -1,6 +1,7 @@
 ## Core
 
-- [ ] `--enable-mclib`
+- [x] Minimal version of Gettext is 0.19.8 (#5201)
+- [x] `--enable-mclib` (#5188)
 - [x] `--enable-charset` (#4674)
 - [ ] `--disable-subshell`
   - Instead, add a setting.
@@ -11,7 +12,7 @@
 - [x] `reset_hp_softkeys` (#4983)
 - [ ] User friendly representation of shortcut keys (#3087)
 - [ ] QNX "support"
-- [ ] Remove `fast_refresh` (#4992)
+- [x] Remove `fast_refresh` (#4992)
 
 ## Skins
 
