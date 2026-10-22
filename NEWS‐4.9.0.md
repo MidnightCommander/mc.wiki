@@ -17,6 +17,8 @@ During this release cycle, we migrated our development infrastructure from our T
     - Remove `--with-screen=ncursesw`
     - Search order: system path (`--with-ncurses-libdir`, `--with-ncurses-includedir`), then `pkg-config` (NCURSES_LIBS, NCURSES_CFLAGS)
   * Remove "Display bits" dialog (#1612)
+  * Remove obsolete cppcheck & doxygen infrastructure (#4573)
+  * Migrate formatter from `indent` to `clang-format` (#4592)
   * Add about box for `mc` and show display info there (#4704)
     - Extract year from translatable copyright message (#4875 / #4876)
   * Add `SortByVersion` keymap entry (#4695)
@@ -96,8 +98,6 @@ During this release cycle, we migrated our development infrastructure from our T
 
   * Code cleanup (#4633, #4748, #5035, #5042, #5051)
   * cons.saver cleanups (#4847 / #4848 / #4857)
-  * Remove obsolete cppcheck & doxygen infrastructure (#4573)
-  * Migrate formatter from `indent` to `clang-format` (#4592)
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
   * Implement online man pages rendering and extend linter (#4666, #4691)
   * Use HTTPS for OSU OSL mirrors (and everywhere else) (#4570)
