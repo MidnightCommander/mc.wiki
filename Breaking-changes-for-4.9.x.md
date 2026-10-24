@@ -1,5 +1,6 @@
 ## Core
 
+- [ ] Fail `./configure` upon unsupported options
 - [x] Minimal version of Gettext is 0.19.8 (#5201)
 - [x] `--enable-mclib` (#5188)
 - [x] `--enable-charset` (#4674)
