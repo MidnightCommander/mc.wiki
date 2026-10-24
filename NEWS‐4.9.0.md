@@ -230,6 +230,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * vfs: clear stale errno in `local_(open|read)dir` (#5156)
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
   * tests: link via LDADD instead of LIBS (#4803 / #4806)
+  * Fix man viewing with mandoc in user menu (#5203)
   * Suppress printing last `pwd` with `-P` only for `S-F10` (#4834)
   * Remove escaping from dashes in help section titles (#5050)
   * Help window: Add left padding, remove double spacing from help text (#5040)
