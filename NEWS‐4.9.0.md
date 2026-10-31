@@ -29,6 +29,11 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add `xterm-direct*` as recognized terminal types (#4899 / #4900)
   * Add file cloning support for FreeBSD, Solaris and macOS (#4991 / #5082 / #5083)
     - Disable full file cloning when destination exists (#5176 / #5178)
+  * Remove `torben_fj_mode` panel navigation strategy (#4978)
+  * Remove `--colors` command line option and `MC_COLOR_TABLE` environment variable (#4908)
+  * Remove `S-Lang`-only resetting of softkeys for extinct HP terminals (#4983)
+  * Remove the broken `fast_refresh` option (#4992)
+  * Remove unmaintained/unsupported listing format mode editor (#5116 / #5118)
   * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
   * Enable filename scrolling (add default bindings) and fix background color (#4685)
@@ -41,13 +46,9 @@ During this release cycle, we migrated our development infrastructure from our T
   * Column separator vertical lines now extend to touch the outer frame (#2109)
   * Quick view panel: add title (#4948)
   * Tree panel: change title color to indicate active panel (#4948)
-  * Remove `torben_fj_mode` panel navigation strategy (#4978)
-  * Remove `--colors` command line option and `MC_COLOR_TABLE` environment variable (#4908)
-  * Remove `S-Lang`-only resetting of softkeys for extinct HP terminals (#4983)
-  * Remove the broken `fast_refresh` option (#4992)
-  * Remove unmaintained/unsupported listing format mode editor (#5116 / #5118)
   * Do not intercept 'cd' in compound commands (#73 / #5121)
   * Skip entries vanished during deletion like AppleDouble (#4720 / #4722)
+  * Thorough directory compare mode works on any VFS (#3095 / #5197)
 
 ### VFS
 
