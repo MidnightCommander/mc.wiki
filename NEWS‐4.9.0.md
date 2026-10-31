@@ -36,6 +36,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Remove unmaintained/unsupported listing format mode editor (#5116 / #5118)
   * strutil: use signed type for string length (#4706)
   * Show directory size in `bsize` format if computed (#4700)
+  * Show the progress of file operations in the terminal (#4681 / #5183)
   * Enable filename scrolling (add default bindings) and fix background color (#4685)
   * Panelize: allow restoring external panelize and document it (#3767 / #4839)
   * Subshell integration
