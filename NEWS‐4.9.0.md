@@ -156,6 +156,8 @@ During this release cycle, we migrated our development infrastructure from our T
     - Improve syntax documentation for mcedit (#3734, #5077)
     - Convert URLs of the manuals to explicit hyperlinks (#4963, #5016)
     - Clarify 'Reverse files only' and add 'Invert selection' to the manual (#4902 / #4918)
+    - Fix errors and style warnings (#5213)
+ 
 
 ### Fixes
 
