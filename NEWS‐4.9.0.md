@@ -59,6 +59,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Add extension-based fallbacks for handling JAR and WAR files to mc.ext (#4861 / #4862)
   * Add ddeb/udeb extensions to filehighlight.ini and mc.ext (#5108 / #5109)
   * Remove obsolete VFS for defunct Bad Penguin Linux distro packages (#4965 / #5013)
+  * Remove remove shell VFS built-in fallback scripts (#5155)⁠
   * ftpfs: add MFMT support to preserve file modification time (#4456 / #5111)
 
 ### Editor
