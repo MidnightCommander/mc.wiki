@@ -50,6 +50,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Do not intercept 'cd' in compound commands (#73 / #5121)
   * Skip entries vanished during deletion like AppleDouble (#4720 / #4722)
   * Thorough directory compare mode works on any VFS (#3095 / #5197)
+  * Compare directories: don't read a file compared with itself (#5219)⁠
 
 ### VFS
 
