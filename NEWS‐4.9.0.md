@@ -226,6 +226,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * vfs: uarj: fix broken arj support (#4882)
   * vfs: ualz: fix broken alz support (#4886)
   * vfs: clear stale errno in `local_(open|read)dir` (#5156)
+  * vfs: don't match a VFS prefix as a substring (#5224 / #5226⁠)
   * tests: fix "make check" not to leave tmp directories behind (#4879 / #4881)
   * tests: link via LDADD instead of LIBS (#4803 / #4806)
   * Fix man viewing with mandoc in user menu (#5203)
