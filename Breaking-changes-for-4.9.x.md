@@ -2,6 +2,7 @@
 
 - [ ] Fail `./configure` upon unsupported options
 - [x] Minimal version of Gettext is 0.19.8 (#5201)
+- [ ] Bump GLib to GLib 2.56, remove g_ptr_array_find_with_equal_func
 - [x] `--enable-mclib` (#5188)
 - [x] `--enable-charset` (#4674)
 - [ ] `--disable-subshell`
