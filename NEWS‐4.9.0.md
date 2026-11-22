@@ -102,6 +102,7 @@ During this release cycle, we migrated our development infrastructure from our T
 ### Misc
 
   * Code cleanup (#4633, #4748, #5035, #5042, #5051)
+  * glibcompat: use g_ptr_array_sort_values() from 2.76 (#5211)
   * cons.saver cleanups (#4847 / #4848 / #4857)
   * Use compiler attribute detection and add `nonstring` annotations (#4690)
   * Implement online man pages rendering and extend linter (#4666, #4691)
