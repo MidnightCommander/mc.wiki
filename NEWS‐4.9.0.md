@@ -159,6 +159,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * FTBFS with ncurses-5.9 (#4800, #4817)
   * FTBFS due to C23 string function prototype changes (#5113)
   * Crash upon M-E (View/Edit history) if visited filenames contain special chars (#4752)
+  * Crashes and truncation when parsing filepos entries w/o filename (#5234)⁠
   * Data loss when canceling move file operation across volumes with preserving ext2 attributes (#4759)
   * Leaking of `%pkglibexecdir%` into man pages in some cases (#4729)
   * Patterns in mc's configuration files are assumed to be in ASCII character set (#4665)
