@@ -224,6 +224,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * vfs: ftpfs: actually use the .netrc password (#3869 / #4831)
   * vfs: ftpfs: reconnect on 421 for every command (#2074 / #5175 / #5177)
   * vfs: sftpfs: customize error message when `known_hosts` cannot be opened (#4670)
+  * vfs: tarfs: fix crashes in sparse archive handling (#5227 / #5228)
   * vfs: extfs: fix quoting in uwim and other extfs scripts (#4842)
   * vfs: patchfs doesn't work for `Z`, `xz` & `zst` compressed diffs (#4707)
   * vfs: uarj: fix broken arj support (#4882)
