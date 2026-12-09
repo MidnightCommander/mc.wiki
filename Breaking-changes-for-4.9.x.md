@@ -18,3 +18,6 @@
 
 ## Skins
 
+## Editor
+
+- Remove "Group undo", make it default (#3139)
