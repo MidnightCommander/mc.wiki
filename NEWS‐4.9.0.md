@@ -205,7 +205,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * tty: mouse clicks don't work when built with ncurses-6 (#4144 / #4796)
   * tty: allow more than 128 or 256 color pairs (#5018)
   * tty: allocate fewer ncurses color pairs so that we don't run out of them on 8-color terminals (#5020)
-  * tty: fix lockups by ensuring that stdin is a tty (#5173)
+  * tty: fix lockups by ensuring that stdin is a tty (#5173 / #5243)
   * tty: fix hang when drawing a line with negative length (#5232)
   * mcedit: segfault after pressing Shift+F4 (#4650)
   * mcedit: segfault when opening Syntax file (#4717, #4738)
