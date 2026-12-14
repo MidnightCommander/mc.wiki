@@ -6,7 +6,7 @@
 - [x] `--enable-mclib` (#5188)
 - [x] `--enable-charset` (#4674)
 - [ ] `--disable-subshell`
-  - Instead, add a setting.
+  - Instead, add a setting
 - [x] `--colors` option (#4908 / #4980)
 - [x] `undelfs` (#4965 / #4979)
 - [ ] `a1` and `c1` keys (#4317)
