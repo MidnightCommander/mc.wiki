@@ -189,6 +189,7 @@ During this release cycle, we migrated our development infrastructure from our T
   * Fixes to Emacs keymap (Cut / Remove) (#3755 / #4866)
   * Fix menu Home and End key bindings (#5181)
   * Keep tags on files skipped while moving (#4782 / #5239)⁠
+  * Refresh Quick view after the editor returns (#4939 / #5240)⁠
   * locale: avoid nested gettext calls and fix untranslated strings (#4868 / #4887)
   * buildsys: use foreign strictness to keep INSTALL symlink (#5191)
   * subshell: reorder pty/pipe file descriptor acquisition (#4724)
